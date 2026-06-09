@@ -15,6 +15,10 @@ export function AuthProvider({ children }) {
 
   const logout = useCallback(() => {
     localStorage.removeItem(TOKEN_KEY);
+    localStorage.removeItem('token');
+    localStorage.removeItem('ayd_workspace');
+    localStorage.removeItem('ayd_active_workspace');
+    localStorage.removeItem('ayd_active_table');
     setToken(null);
     setUser(null);
   }, []);

@@ -195,6 +195,7 @@
   white-space: pre-wrap;
   word-wrap: break-word;
   overflow-x: auto;
+  max-height: 300px; /* adjust as needed */
 }
 
 .docs-api-window pre {
